@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Speech Emotion Analyzer",
+  "description": "Analyzes the emotion in your voice by recording audio or uploading a file. It uses a machine learning model to predict emotions like happy, sad, angry, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
